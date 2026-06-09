@@ -1,0 +1,21 @@
+{
+  "name": "send-all-kindle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, open-source send-anything-to-Kindle pipeline with PWA, API, converter, mailer, and extension scaffolds.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node apps/api/server.js",
+    "worker": "node apps/api/worker.js",
+    "lint": "node scripts/check-format.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

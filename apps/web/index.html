@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2937">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Send All Kindle</title>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">Free · open source · self-hostable</p>
+      <h1>Send anything to your Kindle.</h1>
+      <p>Paste an article URL, Markdown, HTML, or plain text. The server turns it into an EPUB and emails it to your Kindle address.</p>
+    </section>
+
+    <form id="send-form" class="card">
+      <label>Kindle email
+        <input name="kindleEmail" type="email" placeholder="you@kindle.com" required>
+      </label>
+      <label>Article URL
+        <input name="url" type="url" placeholder="https://example.com/article">
+      </label>
+      <label>Optional title
+        <input name="title" placeholder="My article">
+      </label>
+      <label>Or paste Markdown / text / HTML
+        <textarea name="body" rows="10" placeholder="# A note\n\nPaste content here if you are not sending a URL."></textarea>
+      </label>
+      <fieldset>
+        <legend>Paste format</legend>
+        <label><input type="radio" name="bodyType" value="markdown" checked> Markdown</label>
+        <label><input type="radio" name="bodyType" value="text"> Text</label>
+        <label><input type="radio" name="bodyType" value="html"> HTML</label>
+      </fieldset>
+      <button type="submit">Send to Kindle</button>
+      <p class="hint">Before sending, approve the server's sender address in Amazon's Kindle personal document settings.</p>
+    </form>
+
+    <section id="status" class="card status" hidden></section>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
