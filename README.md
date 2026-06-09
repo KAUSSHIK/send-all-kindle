@@ -1,6 +1,11 @@
 # Send All Kindle
 
-Send All Kindle is a free, open-source pipeline for sending articles, newsletters, Markdown, pasted text, HTML, and uploaded/forwarded content to a Kindle with one click. It is designed as a self-hostable alternative to paid read-it-on-Kindle services: a phone-friendly PWA, an HTTP API, a browser extension, an inbound-email path, and a reusable conversion pipeline.
+Send All Kindle is a free, open-source way to get any article onto your Kindle. There are two paths, depending on how much you want to run yourself:
+
+- **📱 iPhone, $0, no server (recommended):** a one-tap Apple Shortcut that extracts the article on your phone and emails it to your Kindle from your own approved email. Nothing to host, no accounts, no cost — ever. **→ [docs/iphone-shortcut.md](docs/iphone-shortcut.md)**
+- **🖥️ Self-hosted pipeline (advanced / Android / automation):** a phone-friendly PWA, an HTTP API, a browser extension, an inbound-email path, and a reusable conversion pipeline. Use this for Android, forward-to-Kindle newsletter automation, or batch jobs.
+
+If you have an iPhone and just want to send articles for free, start with the Shortcut — the rest of this README documents the self-hostable pipeline.
 
 ## What is implemented
 
